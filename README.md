@@ -1,8 +1,12 @@
 # My-CV
 CV[CV_2026.pdf](https://github.com/user-attachments/files/35821683/CV_2026.pdf)
 
-SATYENDRA KUMAR
-Forest Fire Monitoring & Geospatial Analytics Specialist,Forest Survey of India, Dehradun Phone No: 8791660218
+![alt text](image.png)
+
+SATYENDRA KUMAR Meteorology Expert USDMA
+![Uploading image.png…]()
+
+Forest Fire Monitoring , Geospatial Analytics Specialist, Remote sensing Expert Phone No: 8791660218
 📍 191 Lakshyavihar, Kaulagarh, Dehradun, Uttarakhand – 248195
 📧 sk7shatty7@gmail.com I📞 +91-8791660218 / +91-7579007741.
 🔗 LinkedIn: https://www.linkedin.com/in/satyendra-kumar-fsi/overlay/contact-info
