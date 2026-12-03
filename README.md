@@ -4,7 +4,7 @@ CV[CV_2026.pdf](https://github.com/user-attachments/files/35821683/CV_2026.pdf)
 ![alt text](image.png)
 
 SATYENDRA KUMAR Meteorology Expert USDMA
-![Uploading image.png…]()
+<img width="578" height="96" alt="image" src="https://github.com/user-attachments/assets/3aa44716-cb94-42c6-9498-394b3630cdc9" />
 
 Forest Fire Monitoring , Geospatial Analytics Specialist, Remote sensing Expert Phone No: 8791660218
 📍 191 Lakshyavihar, Kaulagarh, Dehradun, Uttarakhand – 248195
